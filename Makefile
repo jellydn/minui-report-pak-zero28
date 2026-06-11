@@ -6,7 +6,7 @@ PUSH_SDCARD_PATH ?= /mnt/SDCARD
 PUSH_PLATFORM ?= tg5040
 
 ARCHITECTURES := arm arm64
-PLATFORMS := miyoomini my282 my355 rg35xxplus tg5040 tg5050 trimuismart
+PLATFORMS := miyoomini my282 my355 rg35xxplus tg5040 tg5050 trimuismart zero28
 
 COREUTILS_VERSION := 0.0.28
 EVTEST_VERSION := 0.1.0
