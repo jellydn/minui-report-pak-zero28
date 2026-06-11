@@ -5,3 +5,5 @@ res/fonts/*
 !res/fonts/.gitkeep
 
 !bin/device-report
+!bin/zero28
+!bin/zero28/*
